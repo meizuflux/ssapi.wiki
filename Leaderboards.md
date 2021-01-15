@@ -1,0 +1,2 @@
+# Leaderboards
+The public leaderboards are [here](https://new.scoresaber.com/rankings), and the API endpoint is [here](https://new.scoresaber.com/api/players/1). It is formatted as a list, with each entry going down once on the leaderboard.
