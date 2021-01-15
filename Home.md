@@ -1,4 +1,4 @@
-This is a wiki for all publicly found API endpoints for the website https://new.scoresaber.com. Keep in mind that this website is not yet finished and is missing some key features like leaderboards. 
+This is a wiki for all publicly found API endpoints for the website https://new.scoresaber.com. Keep in mind that this website is not yet finished and is missing some key features like map leaderboards. 
 
 To find all of these endpoints, I used the network tab of chrome. 
 ![](https://i.imgur.com/BpKLxkA.png)
