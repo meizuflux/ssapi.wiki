@@ -8,5 +8,5 @@ You can get to this with a ScoreSaber ID, an example ID is *76561198333869741*. 
 It is formatted as a list, with each entry on the list giving valuable information about the player's top plays. You can see different pages by changing the number at the end of the URL. 
 
 # Recent Plays
-### API Endpoint: https://new.scoresaber.com/api/player/76561198187936410/scores/top/1
+### API Endpoint: https://new.scoresaber.com/api/player/76561198187936410/scores/recent/1
 It is formatted as a list, with each entry on the list giving valuable information about the player's recent plays. As with the top plays, you can see different pages by changing the number at the end of the URL. 
